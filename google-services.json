@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614147752481",
+    "project_id": "fclbaank",
+    "storage_bucket": "fclbaank.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614147752481:android:9f33c1f758d11ed8781960",
+        "android_client_info": {
+          "package_name": "com.FclBaank.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCK9mh87BLR0SReLo_ynEctudvz-A044fc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

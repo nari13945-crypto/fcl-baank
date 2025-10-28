@@ -1,6 +1,7 @@
 {
   "cli": {
-    "version": ">= 13.0.0"
+    "version": ">= 13.0.0",
+    "appVersionSource": "remote"
   },
   "build": {
     "preview": {
@@ -11,6 +12,13 @@
       },
       "env": {
         "EXPO_NO_AUTO_INSTALL": "1"
+      }
+    },
+    "apk": {
+      "developmentClient": false,
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
       }
     },
     "production": {
